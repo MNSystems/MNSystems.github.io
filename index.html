@@ -228,7 +228,7 @@ const ICON={truck:'<path d="M3 13h20v9H3zM23 16h8l5 5v1H23z" fill="none" stroke=
 fac:'<path d="M4 30V16l9 5v-5l9 5v-5l9 5v9z" fill="none" stroke="#0e6f7a" stroke-width="2.4" stroke-linejoin="round"/><rect x="31" y="6" width="5" height="24" fill="#f08a24"/>',
 box:'<path d="M6 12l14-6 14 6v16l-14 6-14-6z M6 12l14 6 14-6 M20 18v16" fill="none" stroke="#0e6f7a" stroke-width="2.4" stroke-linejoin="round"/>',
 doc:'<rect x="8" y="5" width="22" height="30" rx="3" fill="none" stroke="#0e6f7a" stroke-width="2.4"/><path d="M13 14h12M13 20h12M13 26h7" stroke="#f08a24" stroke-width="2.4" stroke-linecap="round"/>'};
-const WHO=[['truck','Логистика и экспедирование','Перевозки, таможня, склады'],['fac','Производство','Цеха, заводы, мастерские'],['box','Оптовая торговля','Дистрибуция и импорт'],['doc','Участники госзакупа','Поставщики и подрядчики']];
+const WHO=[['truck','Логистика и экспедирование','Перевозки, таможня, склады'],['fac','Производство','Цеха, заводы, мастерские'],['box','Поставщики товаров','Дистрибуция и импорт'],['doc','Участники госзакупа','Поставщики и подрядчики']];
 document.getElementById('who').innerHTML=WHO.map(w=>`<div class="w"><svg viewBox="0 0 40 40" aria-hidden="true">${ICON[w[0]]}</svg><b>${esc(w[1])}</b><span>${esc(w[2])}</span></div>`).join('');
 }
 </script>
